@@ -56,7 +56,7 @@ public class Main {
         // Task 4
         System.out.println(" Task 4 ");
 
-        int[] taskFour = new int[]{1, 2, 3, 4, 5};
+        int[] taskFour = new int[]{1, 2, 3, 4, 5, 6, 7};
         for (int w = 0; w < taskFour.length; w++) {
             if (taskFour[w] % 2 != 0) {
                 taskFour[w] += 1;
